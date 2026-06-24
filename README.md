@@ -1,1 +1,0 @@
-# chiropractic-care-knox-reader
